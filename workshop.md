@@ -13,8 +13,6 @@
 
 每個段落都有對應的 Git tag，用 `git checkout <tag>` 切換進度。
 
----
-
 ## 1. 專案初始化
 
 ```bash
@@ -25,4 +23,22 @@ npm install pinia msw
 
 ```
 git checkout v0.1-init
+```
+
+## 2. Tailwind CSS 設定
+
+安裝 Tailwind CSS 4：
+
+```bash
+npm install tailwindcss @tailwindcss/vite
+```
+
+修改 `vite.config.ts` 加入 plugin，然後在 `src/style.css` 加入：
+
+```css
+@import "tailwindcss";
+```
+
+```
+git checkout v0.2-tailwind
 ```
